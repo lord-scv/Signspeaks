@@ -1,0 +1,47 @@
+# Python virtual environment
+backend/.venv/
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Node.js dependencies
+frontend/node_modules/
+node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/.env.local
+
+# ML Models and Dataset
+# Note: Keep confusion matrix and classes.json if needed, but ignore the large model file and training data
+backend/data/
+backend/models/signspeaks_model.keras
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
